@@ -61,7 +61,7 @@ Order tags by post count (most popular first) within each letter:
 
 Display tags even if they have no posts:
 
-[alphabetical_tags hide_empty="false"]
+[alphabetical_tags hide_empty="false" min_count="0"]
 
 ### Hide Post Counts
 Show tags without the number of posts:

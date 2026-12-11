@@ -100,17 +100,15 @@ Visitors see nothing. Logged-in users who can edit posts see a "No tags found." 
 There are two default behaviours that can cause a tag to be hidden:
 
 * `hide_empty` is set to `true` by default, meaning tags with no 
-  posts assigned to them will not appear. To show all tags regardless 
-  of post count, use:
-
-    [alphabetical_tags hide_empty="false"]
+  posts assigned to them will not be queried. When set to `false`,
+  tags with no posts are still filtered by the default `min_count="1"`.
 
 * `min_count` is set to `1` by default, meaning a tag must have at 
   least one post to display. If you have raised this value, tags below 
   that threshold will be hidden. For example, if you have set 
   `min_count="5"`, any tag with fewer than 5 posts will not appear.
 
-To display all tags with no restrictions:
+To display tags with no posts:
 
     [alphabetical_tags hide_empty="false" min_count="0"]
 

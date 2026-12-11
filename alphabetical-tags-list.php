@@ -252,7 +252,7 @@ private function enqueue_assets($with_jump_nav) {
             $tags = array();
         }
 
-        if ($atts['min_count'] > 1) {
+        if ($atts['min_count'] > 0) {
             $tags = array_filter($tags, function($tag) use ($atts) {
                 return $tag->count >= $atts['min_count'];
             });
