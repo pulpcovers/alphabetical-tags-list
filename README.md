@@ -171,6 +171,9 @@ The rendered list is not cached between requests; use a page-cache plugin if you
 
 ## Changelog
 
+### 1.2.1
+- Updated release metadata and declared compatibility with WordPress 7.2
+
 ### 1.2.0
 - **Performance:** assets load only where the shortcode renders; cached character normalization; `IntersectionObserver`-based active-letter tracking
 - **Accessibility:** visible focus styles, ARIA labels and states, reduced-motion support, focus moves to the section heading

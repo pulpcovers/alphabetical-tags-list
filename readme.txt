@@ -3,7 +3,7 @@ Contributors: pulpcovers
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -155,6 +155,9 @@ Not yet. The plugin currently supports the built-in post_tag taxonomy.
 Yes. You can place the shortcode in any block that supports shortcodes.
 
 == Changelog ==
+
+= 1.2.1 =
+* Updated release metadata and declared compatibility with WordPress 7.2
 
 = 1.2.0 =
 * Performance: assets load only where the shortcode renders; cached character normalization; IntersectionObserver-based active-letter tracking

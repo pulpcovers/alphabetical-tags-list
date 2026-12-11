@@ -3,12 +3,13 @@
 * Plugin Name: Alphabetical Tags List
 * Plugin URI: https://github.com/pulpcovers/alphabetical-tags-list
 * Description: Display all tags alphabetically grouped by first letter using shortcode [alphabetical_tags]
-* Version: 1.2.0
+* Version: 1.2.1
 * Author: PulpCovers
 * Author URI: https://pulpcovers.com
 * License: GPLv2 or later
 * License URI: https://www.gnu.org/licenses/gpl-2.0.html
 * Text Domain: alphabetical-tags-list
+* Tested up to: 7.2
 */
 // Prevent direct access
 if (!defined('ABSPATH')) {
@@ -17,7 +18,7 @@ if (!defined('ABSPATH')) {
 // Single source of truth: the Version header above
 define('ALPHABETICAL_TAGS_VERSION', (function () {
     $data = get_file_data(__FILE__, array('Version' => 'Version'));
-    return !empty($data['Version']) ? $data['Version'] : '1.2.0';
+    return !empty($data['Version']) ? $data['Version'] : '1.2.1';
 })());
 define('ALPHABETICAL_TAGS_PLUGIN_URL', plugin_dir_url(__FILE__));
 class Alphabetical_Tags_List {
